@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bangkok Dining</title>
+<meta name="description" content="Find Michelin-listed places to eat in Bangkok by budget, date, time and area.">
+<style>
+:root{--ink:#123c34;--pink:#d81b72;--deep:#8f0c48;--pale:#fde6f0;--line:#bcd2cb;--soft:#46645d}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Gill Sans","Gill Sans Nova",Candara,Calibri,"Trebuchet MS",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--pink);color:#fff;padding:26px 0 28px}
+header :focus-visible{outline-color:#fff}
+h1{font-size:19px;margin:0 0 16px}
+.ask{font-weight:700;font-size:clamp(28px,6.4vw,60px);line-height:1.2;display:block}
+.ask output{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;margin:10px 0 0;accent-color:#fff;cursor:pointer}
+.scale{display:flex;justify-content:space-between;font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:14px 20px;padding:22px 0 8px;align-items:flex-end}
+.controls label{display:grid;gap:4px;font-size:15px;color:var(--soft)}
+.controls .wide{flex:1 1 220px}
+select,.controls input{font:inherit;color:var(--ink);height:46px;padding:6px 10px;border:2px solid var(--ink);background:#fff;border-radius:4px;width:100%}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin:8px 0}
+.count{margin:0;font-weight:700}
+button{font:inherit;color:var(--ink);background:none;border:0;text-decoration:underline;min-height:44px;padding:0;cursor:pointer}
+h2{font-size:23px;margin:30px 0 4px;color:var(--pink)}
+ul{list-style:none;margin:0;padding:0}
+.place{display:grid;grid-template-columns:190px 1fr;gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.price b{font-size:27px;line-height:1.2;font-variant-numeric:tabular-nums;display:block}
+.price span{font-size:14px;color:var(--soft)}
+h3{margin:0;font-size:20px;line-height:1.4}
+.badge{display:inline-block;font-size:14px;font-weight:700;background:var(--pale);color:var(--deep);padding:0 8px;border-radius:4px;margin-left:8px;vertical-align:2px}
+.place p{margin:2px 0}
+.meta{font-size:15px;color:var(--soft)}
+.warn{font-size:15px;color:var(--deep)}
+.links{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px}
+.links a,summary{padding:6px 0}
+summary{cursor:pointer;text-decoration:underline}
+details a{display:block;padding:4px 0}
+.empty{padding:28px 0}
+footer{margin-top:44px;border-top:4px solid var(--ink);padding:18px 0 48px;font-size:15px}
+footer p{max-width:75ch}
+@media(max-width:640px){.place{grid-template-columns:1fr}.controls label{flex:1 1 140px}.controls .wide{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Bangkok Dining</h1>
+  <label class="ask" for="budget">Up to <output id="amount" for="budget"></output> baht each</label>
+  <input id="budget" type="range" min="500" max="5500" step="100" value="3500">
+  <div class="scale"><span>500</span><span>5,500</span></div>
+</div></header>
+<main class="wrap">
+  <div class="controls">
+    <label class="wide">Search name, dish or street<input id="text" type="search" placeholder="noodle, crab, Silom"></label>
+    <label>Date<input id="date" type="date"></label>
+    <label>Meal<select id="meal"><option value="">Lunch or dinner</option><option value="lunch">Lunch</option><option value="dinner">Dinner</option></select></label>
+    <label>Area<select id="zone"><option value="">All areas</option></select></label>
+    <label>Rating<select id="award"><option value="">Any</option><option value="star">Starred</option><option value="bib">Bib Gourmand</option></select></label>
+    <label>Order<select id="sort"><option value="zone">By area</option><option value="low">Cheapest first</option><option value="high">Priciest first</option></select></label>
+  </div>
+  <div class="bar"><p class="count" id="count" aria-live="polite"></p><button id="reset" type="button">Clear filters</button></div>
+  <div id="list"></div>
+</main>
+<footer><div class="wrap">
+  <p>Starred prices are estimates for food only: the menu price plus 10% service and 7% VAT. “Under 1,000” means we could not find the price of a full meal at that Bib Gourmand place. It is the guide's rough limit for one meal, not a quoted price.</p>
+  <p>Places with unknown hours stay in the results with a note to confirm them. Details change, so check with the restaurant before you go. This is an unofficial guide with no link to the MICHELIN Guide or the restaurants.</p>
+  <p id="checked"></p>
+</div></footer>
+<script src="places.js"></script>
+<script>
+const G=window.GUIDE,$=i=>document.getElementById(i),W=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],num=n=>n.toLocaleString("en-US");
+const SPAN={lunch:[690,840],dinner:[1080,1230]};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const link=(x,u)=>{const a=el("a","",x);a.href=u;a.target="_blank";a.rel="noopener";return a};
+const fold=s=>s.normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
+const mins=t=>+t.slice(0,2)*60+ +t.slice(3);
+G.zones.forEach(z=>$("zone").add(new Option(z,z)));
+const isBib=p=>p.award==="Bib Gourmand",vague=(p,o)=>isBib(p)&&(o.price==null||o.unit==="dish");
+// These rules match skills/bangkok-dining/scripts/find.py
+const cost=(p,o)=>vague(p,o)?G.bib_ceiling:Math.round(o.price*(o.plus?G.surcharge:1));
+function open(o,meal){
+  if(!o.hours)return null;
+  const [a,b]=SPAN[meal];let unsure=false;
+  for(const [s,e] of o.hours){
+    if((s&&mins(s)>b)||(e&&mins(e)<=a))continue;
+    if((s&&e)||(!s&&mins(e)>b)||(!e&&mins(s)>=a))return true;
+    unsure=true}
+  return unsure?null:false}
+const fits=(p,s)=>p.offers.filter(o=>cost(p,o)<=s.budget&&(!s.day||!o.days||o.days.includes(s.day))&&(!s.meal||open(o,s.meal)!==false)).sort((a,b)=>cost(p,a)-cost(p,b));
+const dayText=d=>!d?"Days not confirmed":d.length===7?"Daily":d.join(", ");
+const hourText=h=>!h?"hours not confirmed":h.map(([s,e])=>s&&e?s+"–"+e:s?"from "+s:"until "+e).join(" and ");
+const month=m=>new Date(m+"-01T00:00:00Z").toLocaleDateString("en-GB",{month:"short",year:"numeric",timeZone:"UTC"});
+function row(p,os,s){
+  const li=el("li","place"),pr=el("div","price"),bd=el("div"),o=os[0];
+  if(vague(p,o))pr.append(el("b","","Under 1,000"),el("span","","Guide's limit per meal"));
+  else pr.append(el("b","",(o.plus?"About ":"Up to ")+num(cost(p,o))),el("span","",o.plus?"With tax and service":o.unit==="dish"?"For one dish":"Typical spend each"));
+  const h=el("h3","",p.name);h.append(el("span","badge",p.award));if(p.new_2027)h.append(el("span","badge","New in 2027"));
+  bd.append(h,el("p","",p.food),el("p","meta",p.area));
+  os.forEach(o=>{let t=o.label?o.label+(o.plus?" "+num(o.price)+"++":/\d$/.test(o.label)?" baht":" "+num(o.price)+" baht")+" ("+month(o.price_asof)+"). ":"";
+    bd.append(el("p","meta",t+dayText(o.days)+", "+hourText(o.hours)))});
+  if(s.meal&&open(o,s.meal)===null)bd.append(el("p","warn","Confirm it is open for "+s.meal+"."));
+  if(p.check)bd.append(el("p","warn","Confirm first: "+p.check));
+  if(p.note)bd.append(el("p","meta",p.note));
+  const l=el("div","links"),d=el("details");l.append(link("Find on Google Maps","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.name+" Bangkok")));
+  d.append(el("summary","","Sources ("+p.sources.length+")"));p.sources.forEach(k=>d.append(link(G.sources[k].name,G.sources[k].url)));
+  l.append(d);bd.append(l);li.append(pr,bd);return li}
+function draw(){
+  const d=$("date").value,s={budget:+$("budget").value,day:d?W[new Date(d+"T00:00:00Z").getUTCDay()]:"",meal:$("meal").value,zone:$("zone").value,award:$("award").value,sort:$("sort").value,text:fold($("text").value)};
+  $("amount").textContent=num(s.budget);
+  const hit=G.places.map(p=>({p,os:fits(p,s)})).filter(({p,os})=>os.length&&(!s.zone||p.zone===s.zone)&&(!s.award||(s.award==="bib")===isBib(p))&&(!s.text||fold(p.name+p.food+p.area+p.zone).includes(s.text)));
+  $("count").textContent=hit.length+(hit.length===1?" place":" places")+(s.day?" open on "+s.day:"");
+  const box=$("list");box.replaceChildren();
+  if(!hit.length){box.append(el("p","empty","Nothing fits all of these. Raise the budget, or clear the date, area or search."));return}
+  const by=(a,b)=>cost(a.p,a.os[0])-cost(b.p,b.os[0]);
+  const add=(t,a)=>{if(t)box.append(el("h2","",t));const u=el("ul");a.forEach(x=>u.append(row(x.p,x.os,s)));box.append(u)};
+  if(s.sort==="zone")G.zones.forEach(z=>{const a=hit.filter(x=>x.p.zone===z).sort(by);if(a.length)add(z,a)});
+  else add("",hit.sort(s.sort==="low"?by:(a,b)=>by(b,a)))}
+const ids=["text","date","meal","zone","award"];
+[...ids,"budget","sort"].forEach(i=>$(i).addEventListener("input",draw));
+$("reset").addEventListener("click",()=>{ids.forEach(i=>$(i).value="");$("budget").value=5500;draw()});
+$("checked").textContent="Information checked "+G.checked+".";
+draw();
+</script>
+</body>
+</html>

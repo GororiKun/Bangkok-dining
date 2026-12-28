@@ -1,0 +1,1614 @@
+{
+ "checked": "2026-12-29",
+ "currency": "THB",
+ "surcharge": 1.177,
+ "bib_ceiling": 1000,
+ "zones": [
+  "Old Town & Dusit",
+  "Chinatown & Talat Noi",
+  "Riverside",
+  "Silom & Sathon",
+  "Siam & Phloen Chit",
+  "Sukhumvit",
+  "West bank",
+  "Elsewhere"
+ ],
+ "sources": {
+  "vt": {
+   "name": "Visit Thailand Today: Michelin list 2027",
+   "url": "https://www.visitthailandtoday.com/guides/michelin-restaurants-bangkok"
+  },
+  "bm": {
+   "name": "Bangkok Menus: tasting menu prices",
+   "url": "https://alpha-0619.github.io/bangkok-menus/tasting-menu-prices/"
+  },
+  "bf": {
+   "name": "Bangkok Foodie: Michelin list",
+   "url": "https://bangkokfoodie.com/en/michelin-restaurants-bangkok/"
+  },
+  "fb": {
+   "name": "Forbes Advisor: starred menu prices, Nov 2026",
+   "url": "https://www.forbes.com/advisor/credit-cards/travel-rewards/eaten-at-21-of-bangkoks-48-michelin-starred-restaurants/"
+  },
+  "mia": {
+   "name": "Mia (official site)",
+   "url": "https://miarestaurantbkk.com/table-notes/best-value-lunch-menus-bangkok-michelin-starred/"
+  },
+  "mg": {
+   "name": "MICHELIN Guide: Bib Gourmand 2027",
+   "url": "https://guide.michelin.com/th/en/article/michelin-guide-ceremony/bib-gourmand-thailand-2027"
+  },
+  "bolan": {
+   "name": "Bo.lan (official site)",
+   "url": "https://www.bolan.co.th/?lang=en"
+  },
+  "isang": {
+   "name": "I-SANG (official site)",
+   "url": "https://www.isangbkk.com/"
+  },
+  "nahm": {
+   "name": "nahm (official site)",
+   "url": "https://www.comohotels.com/thailand/como-metropolitan-bangkok/nahm-bangkok"
+  },
+  "chope": {
+   "name": "Chope: Saneh Jaan",
+   "url": "https://www.chope.co/bangkok-restaurants/restaurant/saneh-jaan"
+  },
+  "wnf": {
+   "name": "WNF Diary: Saneh Jaan, Sep 2026",
+   "url": "https://wnfdiary.com/saneh-jaan-review-authentic-thai/"
+  },
+  "bcct": {
+   "name": "British Chamber of Commerce Thailand: Sartoria release, Jul 2026",
+   "url": "https://members.bccthai.com/bcct/asp/gpages.asp?GPagesID=4791&SponsorID=0&p=0&MenuCatID=0&MenuItemID=0"
+  },
+  "vtak": {
+   "name": "Visit Thailand Today: Aksorn",
+   "url": "https://www.visitthailandtoday.com/restaurants/bangkok/aksorn"
+  },
+  "to": {
+   "name": "Time Out Bangkok: Rung Rueang",
+   "url": "https://www.timeout.com/bangkok/restaurants/rung-rueang-pork-noodles"
+  },
+  "nyt": {
+   "name": "Not Your Typical Tourist: Rung Rueang shops",
+   "url": "https://notyourtypicaltourist.com/thailand-2/pork-noodle-rung-reung/"
+  },
+  "mblue": {
+   "name": "MICHELIN Guide 2027: Blue",
+   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/blue-by-alain-ducasse"
+  },
+  "metcha": {
+   "name": "MICHELIN Guide 2027: etcha",
+   "url": "https://guide.michelin.com/gb/en/bangkok-region/bangkok/restaurant/etcha"
+  },
+  "melem": {
+   "name": "MICHELIN Guide 2027: Elements",
+   "url": "https://guide.michelin.com/au/en/bangkok-region/bangkok/restaurant/elements"
+  },
+  "mnahm": {
+   "name": "MICHELIN Guide 2027: Nahm",
+   "url": "https://guide.michelin.com/au/en/bangkok-region/bangkok/restaurant/nahm"
+  },
+  "misang": {
+   "name": "MICHELIN Guide 2027: I-SANG",
+   "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/i-sang"
+  },
+  "mledu": {
+   "name": "MICHELIN Guide 2026: Le Du",
+   "url": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/le-du"
+  },
+  "m8020": {
+   "name": "MICHELIN Guide 2027: 80/20",
+   "url": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/80-20"
+  },
+  "maun": {
+   "name": "MICHELIN Guide 2027: Aunglo by Yangrak",
+   "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/aunglo-by-yangrak"
+  },
+  "mniyom": {
+   "name": "MICHELIN Guide 2027: Thai Niyom",
+   "url": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/thai-niyom"
+  },
+  "murai": {
+   "name": "MICHELIN Guide 2027: Urai Braised Goose",
+   "url": "https://guide.michelin.com/hu/en/bangkok-region/bangkok/restaurant/urai-braised-goose"
+  },
+  "mhia": {
+   "name": "MICHELIN Guide 2026: Hia Wan Khao Tom Pla",
+   "url": "https://guide.michelin.com/ch/fr/bangkok-region/bangkok/restaurant/hia-wan-khao-tom-pla"
+  },
+  "mpae": {
+   "name": "MICHELIN Guide 2027: Pae Brass Pot Porridge",
+   "url": "https://guide.michelin.com/tw/en/bangkok-region/bangkok/restaurant/pae-jok-38-years"
+  },
+  "mbun": {
+   "name": "MICHELIN Guide 2026: Bunloet",
+   "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/bunloet"
+  },
+  "mkol": {
+   "name": "MICHELIN Guide 2027: Kolun.h",
+   "url": "https://guide.michelin.com/ee/en/bangkok-region/bangkok/restaurant/kolun-h"
+  },
+  "mprin": {
+   "name": "MICHELIN Guide 2027: KAO SOY PRIN",
+   "url": "https://guide.michelin.com/ie/en/bangkok-region/bangkok/restaurant/kao-soy-prin"
+  }
+ },
+ "places": [
+  {
+   "name": "Saneh Jaan",
+   "award": "1 star",
+   "zone": "Siam & Phloen Chit",
+   "area": "Wireless Road (Sindhorn)",
+   "food": "Classic Thai set menus",
+   "offers": [
+    {
+     "label": "3-course set lunch",
+     "price": 1200,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "11:30",
+       "14:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    },
+    {
+     "label": "Set dinner",
+     "price": 3200,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "fb",
+    "vt",
+    "chope",
+    "wnf"
+   ],
+   "check": "Lunch price: one source says 1,200++ (Nov 2026), another says sets start at 1,500++ (Sep 2026)."
+  },
+  {
+   "name": "Sartoria by Paulo Airaudo",
+   "award": "1 star",
+   "zone": "Silom & Sathon",
+   "area": "The Empire, 56th floor",
+   "food": "Italian",
+   "offers": [
+    {
+     "label": "4-course business lunch",
+     "price": 1800,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "12:00",
+       "14:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "fb",
+    "vt",
+    "bcct"
+   ],
+   "check": "Lunch runs Wed-Sun, but confirm the business lunch is offered at weekends."
+  },
+  {
+   "name": "Mia",
+   "award": "2 stars",
+   "zone": "Sukhumvit",
+   "area": "Sukhumvit 26",
+   "food": "Contemporary tasting menus",
+   "offers": [
+    {
+     "label": "Weekend lunch set",
+     "price": 2850,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "12:00",
+       "13:30"
+      ]
+     ],
+     "price_asof": "2026-08"
+    }
+   ],
+   "sources": [
+    "mia",
+    "fb",
+    "vt"
+   ]
+  },
+  {
+   "name": "Bo.lan",
+   "award": "1 star",
+   "zone": "Sukhumvit",
+   "area": "Sukhumvit 53",
+   "food": "Traditional Thai",
+   "offers": [
+    {
+     "label": "Lunch set",
+     "price": 2880,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "12:00",
+       "14:30"
+      ]
+     ],
+     "price_asof": "2026-11"
+    },
+    {
+     "label": "Balance dinner set",
+     "price": 4600,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "bolan",
+    "bm",
+    "fb"
+   ],
+   "note": "Last dinner order is 21:00."
+  },
+  {
+   "name": "Blue by Alain Ducasse",
+   "award": "2 stars",
+   "zone": "Riverside",
+   "area": "ICONSIAM",
+   "food": "French contemporary",
+   "offers": [
+    {
+     "label": "3-course lunch",
+     "price": 4500,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "12:00",
+       "13:30"
+      ]
+     ],
+     "price_asof": "2026-11"
+    },
+    {
+     "label": "3-course dinner",
+     "price": 4500,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "20:30"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "mblue",
+    "bm",
+    "fb",
+    "mia"
+   ],
+   "check": "A cheaper 2,950++ lunch was listed in Aug 2026 but is missing from the Nov 2026 price lists. Ask when booking."
+  },
+  {
+   "name": "Côte by Mauro Colagreco",
+   "award": "2 stars",
+   "zone": "Riverside",
+   "area": "Capella, Charoen Krung",
+   "food": "Mediterranean",
+   "offers": [
+    {
+     "label": "4-course Escapade lunch",
+     "price": 3800,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "12:00",
+       "14:00"
+      ]
+     ],
+     "price_asof": "2026-10"
+    }
+   ],
+   "sources": [
+    "bm",
+    "mia",
+    "vt"
+   ],
+   "note": "Smart casual; no shorts or flip-flops."
+  },
+  {
+   "name": "Anne-Sophie Pic at Le Normandie",
+   "award": "2 stars",
+   "zone": "Riverside",
+   "area": "Mandarin Oriental",
+   "food": "French",
+   "offers": [
+    {
+     "label": "3-course business lunch",
+     "price": 4500,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "hours": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "fb",
+    "bf",
+    "mia",
+    "vt"
+   ],
+   "check": "Two sources say the business lunch is Wed-Fri; one says Wed-Sun.",
+   "note": "Men need a jacket."
+  },
+  {
+   "name": "Elements, Inspired by Ciel Bleu",
+   "award": "1 star",
+   "zone": "Siam & Phloen Chit",
+   "area": "The Okura Prestige, Wireless Road",
+   "food": "French contemporary",
+   "offers": [
+    {
+     "label": "4-course Ku-Ki dinner",
+     "price": 3700,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "21:30"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "melem",
+    "bm"
+   ]
+  },
+  {
+   "name": "etcha",
+   "award": "1 star",
+   "zone": "Siam & Phloen Chit",
+   "area": "Chatrium Grand, Ratchathewi",
+   "food": "Creative European",
+   "offers": [
+    {
+     "label": "etcha 180 dinner (8+ courses)",
+     "price": 3750,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "metcha",
+    "bm",
+    "bf"
+   ],
+   "note": "Full deposit at booking."
+  },
+  {
+   "name": "Nahm",
+   "award": "1 star",
+   "zone": "Silom & Sathon",
+   "area": "COMO Metropolitan, Sathon",
+   "food": "Regional Thai",
+   "offers": [
+    {
+     "label": "Heritage tasting dinner",
+     "price": 3900,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": "2026-10"
+    }
+   ],
+   "sources": [
+    "nahm",
+    "mnahm",
+    "bm",
+    "vt"
+   ]
+  },
+  {
+   "name": "I-SANG",
+   "award": "1 star",
+   "zone": "Siam & Phloen Chit",
+   "area": "Lang Suan",
+   "food": "Contemporary Korean",
+   "offers": [
+    {
+     "label": "8-course dinner",
+     "price": 3980,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "23:00"
+      ]
+     ],
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "isang",
+    "misang",
+    "bm"
+   ]
+  },
+  {
+   "name": "Aksorn",
+   "award": "1 star",
+   "zone": "Riverside",
+   "area": "Central: The Original Store, Charoen Krung",
+   "food": "Thai from mid-century cookbooks",
+   "offers": [
+    {
+     "label": "Tasting dinner",
+     "price": 4150,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "23:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "vtak",
+    "bm",
+    "vt"
+   ]
+  },
+  {
+   "name": "80/20",
+   "award": "1 star",
+   "zone": "Chinatown & Talat Noi",
+   "area": "Charoen Krung 26",
+   "food": "Modern Thai",
+   "offers": [
+    {
+     "label": "14-course dinner",
+     "price": 4500,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "21:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "m8020",
+    "bm",
+    "vt"
+   ],
+   "check": "Closing time is 21:00 in one source and 23:00 in another.",
+   "note": "The whole table takes the tasting menu."
+  },
+  {
+   "name": "Le Du",
+   "award": "1 star",
+   "zone": "Silom & Sathon",
+   "area": "Silom Soi 7",
+   "food": "Contemporary Thai",
+   "offers": [
+    {
+     "label": "Le Du Journey dinner",
+     "price": 4500,
+     "plus": true,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "18:00",
+       "23:00"
+      ]
+     ],
+     "price_asof": "2026-11"
+    }
+   ],
+   "sources": [
+    "mledu",
+    "bm"
+   ],
+   "note": "Some listings also show lunch Thu-Sat; not confirmed here."
+  },
+  {
+   "name": "Raan Jay Fai",
+   "award": "1 star",
+   "zone": "Old Town & Dusit",
+   "area": "Maha Chai Road",
+   "food": "Crab omelette and wok dishes",
+   "offers": [
+    {
+     "label": "Most dishes 800-1,500",
+     "price": 1500,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "09:00",
+       "19:30"
+      ]
+     ],
+     "price_asof": "2026-10"
+    }
+   ],
+   "sources": [
+    "bf",
+    "vt"
+   ],
+   "note": "Walk-in, cash only, long queues."
+  },
+  {
+   "name": "Krua Apsorn (Dusit)",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Sam Sen Road",
+   "food": "Yellow curry with prawns and lotus root",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ],
+   "note": "The Bib is for the Sam Sen branch, not Dinso Road."
+  },
+  {
+   "name": "Pad Thai Fai Ta Lu",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Dinso Road",
+   "food": "Pad thai with char-grilled pork",
+   "offers": [
+    {
+     "label": "Chicken pad thai, about",
+     "price": 250,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "10:00",
+       "24:00"
+      ]
+     ],
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "vt",
+    "bf"
+   ]
+  },
+  {
+   "name": "K. Panich",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Tanao Road",
+   "food": "Mango sticky rice",
+   "offers": [
+    {
+     "label": "One portion, about",
+     "price": 130,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "07:00",
+       "17:00"
+      ]
+     ],
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "vt"
+   ]
+  },
+  {
+   "name": "Kolun.h",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Phra Nakhon",
+   "food": "Hainanese rice noodles",
+   "offers": [
+    {
+     "label": "One bowl, about",
+     "price": 100,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "08:00",
+       "15:00"
+      ]
+     ],
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "mkol",
+    "vt"
+   ]
+  },
+  {
+   "name": "Ten Suns",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Wisut Kasat Road",
+   "food": "Braised beef noodles",
+   "offers": [
+    {
+     "label": "One bowl, 100-150",
+     "price": 150,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "price_asof": "2026-10"
+    }
+   ],
+   "sources": [
+    "bf",
+    "vt"
+   ],
+   "note": "Cash only."
+  },
+  {
+   "name": "Thai Tham",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Phra Nakhon",
+   "food": "Stewed pig's brain",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       null,
+       "14:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ]
+  },
+  {
+   "name": "Mae Thum Padthai Kheng",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Near Bangkok City Hall",
+   "food": "Pad thai, six ways",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": null,
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt",
+    "mg"
+   ],
+   "note": "Cash only.",
+   "new_2027": true
+  },
+  {
+   "name": "Mae Prapha Crispy Pancake",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Phra Sumen Road",
+   "food": "Khanom buang (crispy pancakes)",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt",
+    "mg"
+   ],
+   "note": "Cash only.",
+   "new_2027": true
+  },
+  {
+   "name": "Jay Ngor Beef Noodle",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Dusit",
+   "food": "Braised beef and offal, with or without noodles",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "06:00",
+       null
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt",
+    "mg"
+   ],
+   "note": "Cash only.",
+   "new_2027": true
+  },
+  {
+   "name": "Bunloet",
+   "award": "Bib Gourmand",
+   "zone": "Old Town & Dusit",
+   "area": "Pom Prap",
+   "food": "Egg noodles with grilled pork",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "mbun",
+    "vt"
+   ],
+   "check": "Sunday opening could not be confirmed.",
+   "note": "Cash only, no bookings."
+  },
+  {
+   "name": "Duck Noodle House",
+   "award": "Bib Gourmand",
+   "zone": "Chinatown & Talat Noi",
+   "area": "Talat Noi",
+   "food": "Braised duck and goose with egg noodles",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "hours": [
+      [
+       null,
+       "15:30"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt",
+    "mg"
+   ],
+   "note": "Cash only.",
+   "new_2027": true
+  },
+  {
+   "name": "Urai Braised Goose",
+   "award": "Bib Gourmand",
+   "zone": "Chinatown & Talat Noi",
+   "area": "Song Wat Road",
+   "food": "Braised goose",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "10:00",
+       "13:00"
+      ],
+      [
+       "16:00",
+       "19:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "murai",
+    "vt"
+   ],
+   "check": "The 2026 listing showed no evening service on Monday.",
+   "note": "Cash only."
+  },
+  {
+   "name": "Samlor",
+   "award": "Bib Gourmand",
+   "zone": "Riverside",
+   "area": "Charoen Krung",
+   "food": "Its signature omelette",
+   "offers": [
+    {
+     "label": "Omelette, about",
+     "price": 380,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": null,
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "vt"
+   ],
+   "note": "Booking advised."
+  },
+  {
+   "name": "Aunglo by Yangrak",
+   "award": "Bib Gourmand",
+   "zone": "Silom & Sathon",
+   "area": "Decho Road",
+   "food": "Charcoal-grilled skewers and rice bowls",
+   "offers": [
+    {
+     "label": "Typical spend 400-800",
+     "price": 800,
+     "plus": false,
+     "unit": "person",
+     "days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "11:30",
+       "14:30"
+      ],
+      [
+       "17:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": "2026-10"
+    }
+   ],
+   "sources": [
+    "maun",
+    "bf"
+   ]
+  },
+  {
+   "name": "Hia Wan Khao Tom Pla",
+   "award": "Bib Gourmand",
+   "zone": "Silom & Sathon",
+   "area": "Chan Road",
+   "food": "Rice soup with silver pomfret",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "16:00",
+       "23:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "mhia",
+    "vt"
+   ],
+   "note": "Cash only."
+  },
+  {
+   "name": "KAO SOY PRIN",
+   "award": "Bib Gourmand",
+   "zone": "Silom & Sathon",
+   "area": "Dusit Central Park, 5th floor",
+   "food": "Khao soi",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "10:00",
+       "21:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "mprin",
+    "mg",
+    "vt"
+   ],
+   "note": "Takes cards.",
+   "new_2027": true
+  },
+  {
+   "name": "Thai Niyom",
+   "award": "Bib Gourmand",
+   "zone": "Siam & Phloen Chit",
+   "area": "Mahatun Plaza, Phloen Chit",
+   "food": "Phuket-style pork belly and regional Thai",
+   "offers": [
+    {
+     "label": "Khao soi, about",
+     "price": 220,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": "2026-12"
+    }
+   ],
+   "sources": [
+    "mniyom",
+    "vt"
+   ],
+   "note": "Takes cards."
+  },
+  {
+   "name": "Rung Rueang Tung Pork Noodle",
+   "award": "Bib Gourmand",
+   "zone": "Sukhumvit",
+   "area": "Sukhumvit 26",
+   "food": "Minced pork noodles",
+   "offers": [
+    {
+     "label": "One bowl, 60-80",
+     "price": 80,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "price_asof": "2026-05"
+    }
+   ],
+   "sources": [
+    "to",
+    "nyt",
+    "vt"
+   ],
+   "check": "The original shop is reported to be takeaway only, with seating in a larger shop across the street.",
+   "note": "Cash only."
+  },
+  {
+   "name": "No Name Noodle",
+   "award": "Bib Gourmand",
+   "zone": "Sukhumvit",
+   "area": "Sukhumvit 26",
+   "food": "Shio soba (ramen)",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "11:00",
+       "16:30"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ]
+  },
+  {
+   "name": "Gokfayuen",
+   "award": "Bib Gourmand",
+   "zone": "Sukhumvit",
+   "area": "Thong Lo",
+   "food": "Shrimp roe noodles and wontons",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt",
+    "mg"
+   ],
+   "new_2027": true
+  },
+  {
+   "name": "Somsak Pu Ob",
+   "award": "Bib Gourmand",
+   "zone": "West bank",
+   "area": "Khlong San",
+   "food": "Crab or prawns with glass noodles",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "16:00",
+       null
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ]
+  },
+  {
+   "name": "Ann Tha Din Daeng",
+   "award": "Bib Gourmand",
+   "zone": "West bank",
+   "area": "Khlong San",
+   "food": "Salt-and-pepper prawns",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": null,
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ]
+  },
+  {
+   "name": "Bokkia Tha Din Daeng",
+   "award": "Bib Gourmand",
+   "zone": "West bank",
+   "area": "Khlong San",
+   "food": "Bokkia (dessert)",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sat",
+      "Sun"
+     ],
+     "hours": null,
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ]
+  },
+  {
+   "name": "Prik-Yuak",
+   "award": "Bib Gourmand",
+   "zone": "Elsewhere",
+   "area": "Phaya Thai",
+   "food": "Squid with yellow chilli",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": null,
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt"
+   ],
+   "note": "Cash only."
+  },
+  {
+   "name": "Pae Brass Pot Porridge 38 Years",
+   "award": "Bib Gourmand",
+   "zone": "Elsewhere",
+   "area": "Bang Sue",
+   "food": "Rice porridge from brass pots",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": [
+      [
+       "06:00",
+       "21:00"
+      ]
+     ],
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "mpae",
+    "vt"
+   ],
+   "note": "Cash only."
+  },
+  {
+   "name": "Kamkinsuk",
+   "award": "Bib Gourmand",
+   "zone": "Elsewhere",
+   "area": "Huai Khwang",
+   "food": "Northern rice noodles in clear soup",
+   "offers": [
+    {
+     "label": null,
+     "price": null,
+     "plus": false,
+     "unit": "dish",
+     "days": [
+      "Mon",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "hours": null,
+     "price_asof": null
+    }
+   ],
+   "sources": [
+    "vt",
+    "mg"
+   ],
+   "new_2027": true
+  }
+ ]
+}
